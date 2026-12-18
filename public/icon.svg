@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8559" />
+      <stop offset="100%" stop-color="#ff4f28" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bmGrad)" />
+  <path d="M156 112h148l56 56v212a24 24 0 0 1-24 24H156a24 24 0 0 1-24-24V136a24 24 0 0 1 24-24z" fill="#ffffff" opacity="0.97"/>
+  <path d="M304 112v56h56" fill="#ffd4c4"/>
+  <rect x="172" y="200" width="96" height="18" rx="9" fill="#1a1e1d"/>
+  <rect x="172" y="238" width="144" height="12" rx="6" fill="#69736f" opacity="0.6"/>
+  <rect x="172" y="266" width="144" height="12" rx="6" fill="#69736f" opacity="0.45"/>
+  <rect x="172" y="302" width="84" height="22" rx="11" fill="#ff572f"/>
+  <circle cx="348" cy="348" r="56" fill="#1a1e1d"/>
+  <text x="348" y="366" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="54" fill="#ff8559">₹</text>
+</svg>

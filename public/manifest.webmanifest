@@ -1,0 +1,24 @@
+{
+  "name": "BillMint — Instant GST Invoice & Bill Generator",
+  "short_name": "BillMint",
+  "description": "Freshly minted invoices in 30 seconds. Auto-calculate GST, CGST & SGST, share via WhatsApp, link or PDF right from your phone.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e4e9e6",
+  "theme_color": "#ff572f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
