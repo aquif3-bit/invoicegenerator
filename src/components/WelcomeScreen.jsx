@@ -17,6 +17,7 @@ import {
   Zap,
   MessageCircle,
   Mail,
+  ExternalLink,
 } from 'lucide-react';
 import { FREE_SAMPLES } from '../data/sampleInvoices';
 import { useAnimatedNumber } from '../utils/useAnimatedNumber';
@@ -669,6 +670,26 @@ export default function WelcomeScreen({
               </a>
             </div>
           </div>
+
+          {/* Sibling Project by Same Developer: ResuMint */}
+          <a
+            href="https://resumint-three.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="clay-inset rounded-[24px] px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:brightness-[1.02] transition group"
+          >
+            <div className="flex items-center gap-2.5 min-w-0">
+              <span className="clay-coral-btn px-2.5 py-0.5 rounded-full text-[10px] font-extrabold shrink-0">
+                Same Developer
+              </span>
+              <p className="text-xs font-bold text-[#1a1e1d] truncate">
+                Also try <span className="text-[#ff572f]">ResuMint</span> — Free ATS-Friendly Resume Builder
+              </p>
+            </div>
+            <span className="text-[11px] font-extrabold text-[#ff572f] inline-flex items-center gap-1 shrink-0 group-hover:translate-x-0.5 transition-transform">
+              Open resumint-three.vercel.app <ExternalLink className="w-3.5 h-3.5" />
+            </span>
+          </a>
         </section>
       </main>
     </div>

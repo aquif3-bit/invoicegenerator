@@ -19,6 +19,7 @@ import {
   Image as ImageIcon,
   MessageCircle,
   Mail,
+  ExternalLink,
 } from 'lucide-react';
 import { CURRENCIES, calculateInvoiceTotals, formatMoney } from '../utils/invoiceMath';
 import { FREE_SAMPLES } from '../data/sampleInvoices';
@@ -1219,6 +1220,15 @@ export default function EditorPanel({
             <Mail className="w-3.5 h-3.5 text-[#ff572f]" /> {siteConfig.supportEmail || 'aquif3@gmail.com'}
           </a>
         </div>
+        <a
+          href="https://resumint-three.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="clay-inset rounded-2xl px-3 py-2 flex items-center justify-between gap-2 text-[11px] font-bold text-[#4e5854] hover:text-[#1a1e1d]"
+        >
+          <span>More from same developer: <strong className="text-[#ff572f]">ResuMint Resume Builder</strong></span>
+          <ExternalLink className="w-3.5 h-3.5 text-[#ff572f] shrink-0" />
+        </a>
       </div>
     </div>
   );
